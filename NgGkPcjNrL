@@ -1,0 +1,23 @@
+```python
+import random
+
+# Generate a list of 10 random numbers between 1 and 100
+random_numbers = [random.randint(1, 100) for _ in range(10)]
+print(random_numbers)
+
+# Shuffle the list of random numbers
+random.shuffle(random_numbers)
+print(random_numbers)
+
+# Sort the list of random numbers in descending order
+random_numbers.sort(reverse=True)
+print(random_numbers)
+
+# Print the average of the random numbers
+average = sum(random_numbers) / len(random_numbers)
+print(average)
+
+# Generate a random password of length 8
+password = ''.join(random.choices('abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890!@#$%^&*', k=8))
+print(password)
+```
